@@ -1,0 +1,20 @@
+{
+  "name": "sdp_transform",
+  "package": "sdp-transform",
+  "version": "1.0.0",
+  "title": "مكتبة sdp_transform — مكتبة sdp_transform للغة APL للغة APL",
+  "description": "مكتبة sdp_transform للغة APL. كلمات عربية للغة APL تلف حزمة sdp_transform.",
+  "entry": "sdp_transform_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sdp-transform"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sdp_transform"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sdp_transform"
+}
